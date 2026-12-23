@@ -179,11 +179,11 @@ Here are some of the technologies I've been working with recently:
 |  🟦 4 | <img src="https://crests.football-data.org/64.png" alt="Liverpool FC" width="20" height="20"> Liverpool FC | 16 | 8 | 5 | 3 | 7 | 29 |
 |  🟨 5 | <img src="https://crests.football-data.org/341.png" alt="Leeds United FC" width="20" height="20"> Leeds United FC | 16 | 7 | 6 | 3 | 10 | 27 |
 |  ⚪ 6 | <img src="https://crests.football-data.org/402.png" alt="Brentford FC" width="20" height="20"> Brentford FC | 16 | 6 | 7 | 3 | 12 | 25 |
-|  ⚪ 7 | <img src="https://crests.football-data.org/67.png" alt="Newcastle United FC" width="20" height="20"> Newcastle United FC | 16 | 7 | 4 | 5 | 4 | 25 |
-|  ⚪ 8 | <img src="https://crests.football-data.org/322.png" alt="Hull City AFC" width="20" height="20"> Hull City AFC | 16 | 6 | 6 | 4 | 6 | 24 |
-|  ⚪ 9 | <img src="https://crests.football-data.org/61.png" alt="Chelsea FC" width="20" height="20"> Chelsea FC | 15 | 7 | 2 | 6 | 3 | 23 |
-|  ⚪ 10 | <img src="https://crests.football-data.org/bournemouth.png" alt="AFC Bournemouth" width="20" height="20"> AFC Bournemouth | 16 | 6 | 5 | 5 | 0 | 23 |
-|  ⚪ 11 | <img src="https://crests.football-data.org/58.png" alt="Aston Villa FC" width="20" height="20"> Aston Villa FC | 15 | 5 | 7 | 3 | 4 | 22 |
+|  ⚪ 7 | <img src="https://crests.football-data.org/58.png" alt="Aston Villa FC" width="20" height="20"> Aston Villa FC | 16 | 6 | 7 | 3 | 6 | 25 |
+|  ⚪ 8 | <img src="https://crests.football-data.org/67.png" alt="Newcastle United FC" width="20" height="20"> Newcastle United FC | 16 | 7 | 4 | 5 | 4 | 25 |
+|  ⚪ 9 | <img src="https://crests.football-data.org/322.png" alt="Hull City AFC" width="20" height="20"> Hull City AFC | 16 | 6 | 6 | 4 | 6 | 24 |
+|  ⚪ 10 | <img src="https://crests.football-data.org/61.png" alt="Chelsea FC" width="20" height="20"> Chelsea FC | 16 | 7 | 2 | 7 | 1 | 23 |
+|  ⚪ 11 | <img src="https://crests.football-data.org/bournemouth.png" alt="AFC Bournemouth" width="20" height="20"> AFC Bournemouth | 16 | 6 | 5 | 5 | 0 | 23 |
 |  ⚪ 12 | <img src="https://crests.football-data.org/73.png" alt="Tottenham Hotspur FC" width="20" height="20"> Tottenham Hotspur FC | 16 | 5 | 5 | 6 | 0 | 20 |
 |  ⚪ 13 | <img src="https://crests.football-data.org/351.png" alt="Nottingham Forest FC" width="20" height="20"> Nottingham Forest FC | 16 | 4 | 6 | 6 | -4 | 18 |
 |  ⚪ 14 | <img src="https://crests.football-data.org/62.png" alt="Everton FC" width="20" height="20"> Everton FC | 16 | 4 | 6 | 6 | -5 | 18 |
