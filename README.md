@@ -173,26 +173,26 @@ Here are some of the technologies I've been working with recently:
 
 | Pos |  Club  | P | W | D | L | GD | Pts |
 |-----|------|----|---|---|---|----|----|
-|  🟢 1 | <img src="https://crests.football-data.org/57.png" alt="Arsenal FC" width="20" height="20"> Arsenal FC | 16 | 11 | 4 | 1 | 14 | 37 |
+|  🟢 1 | <img src="https://crests.football-data.org/57.png" alt="Arsenal FC" width="20" height="20"> Arsenal FC | 17 | 11 | 5 | 1 | 14 | 38 |
 |  🟦 2 | <img src="https://crests.football-data.org/65.png" alt="Manchester City FC" width="20" height="20"> Manchester City FC | 17 | 10 | 4 | 3 | 12 | 34 |
 |  🟦 3 | <img src="https://crests.football-data.org/397.png" alt="Brighton & Hove Albion FC" width="20" height="20"> Brighton & Hove Albion FC | 17 | 10 | 3 | 4 | 25 | 33 |
 |  🟦 4 | <img src="https://crests.football-data.org/64.png" alt="Liverpool FC" width="20" height="20"> Liverpool FC | 17 | 8 | 6 | 3 | 7 | 30 |
 |  🟨 5 | <img src="https://crests.football-data.org/58.png" alt="Aston Villa FC" width="20" height="20"> Aston Villa FC | 17 | 7 | 7 | 3 | 8 | 28 |
 |  ⚪ 6 | <img src="https://crests.football-data.org/341.png" alt="Leeds United FC" width="20" height="20"> Leeds United FC | 17 | 7 | 6 | 4 | 8 | 27 |
 |  ⚪ 7 | <img src="https://crests.football-data.org/402.png" alt="Brentford FC" width="20" height="20"> Brentford FC | 17 | 6 | 8 | 3 | 12 | 26 |
-|  ⚪ 8 | <img src="https://crests.football-data.org/322.png" alt="Hull City AFC" width="20" height="20"> Hull City AFC | 17 | 6 | 7 | 4 | 6 | 25 |
-|  ⚪ 9 | <img src="https://crests.football-data.org/67.png" alt="Newcastle United FC" width="20" height="20"> Newcastle United FC | 17 | 7 | 4 | 6 | 3 | 25 |
-|  ⚪ 10 | <img src="https://crests.football-data.org/61.png" alt="Chelsea FC" width="20" height="20"> Chelsea FC | 16 | 7 | 2 | 7 | 1 | 23 |
+|  ⚪ 8 | <img src="https://crests.football-data.org/61.png" alt="Chelsea FC" width="20" height="20"> Chelsea FC | 17 | 8 | 2 | 7 | 3 | 26 |
+|  ⚪ 9 | <img src="https://crests.football-data.org/322.png" alt="Hull City AFC" width="20" height="20"> Hull City AFC | 17 | 6 | 7 | 4 | 6 | 25 |
+|  ⚪ 10 | <img src="https://crests.football-data.org/67.png" alt="Newcastle United FC" width="20" height="20"> Newcastle United FC | 17 | 7 | 4 | 6 | 3 | 25 |
 |  ⚪ 11 | <img src="https://crests.football-data.org/73.png" alt="Tottenham Hotspur FC" width="20" height="20"> Tottenham Hotspur FC | 17 | 6 | 5 | 6 | 1 | 23 |
 |  ⚪ 12 | <img src="https://crests.football-data.org/bournemouth.png" alt="AFC Bournemouth" width="20" height="20"> AFC Bournemouth | 17 | 6 | 5 | 6 | -1 | 23 |
-|  ⚪ 13 | <img src="https://crests.football-data.org/351.png" alt="Nottingham Forest FC" width="20" height="20"> Nottingham Forest FC | 16 | 4 | 6 | 6 | -4 | 18 |
+|  ⚪ 13 | <img src="https://crests.football-data.org/351.png" alt="Nottingham Forest FC" width="20" height="20"> Nottingham Forest FC | 17 | 4 | 6 | 7 | -6 | 18 |
 |  ⚪ 14 | <img src="https://crests.football-data.org/62.png" alt="Everton FC" width="20" height="20"> Everton FC | 17 | 4 | 6 | 7 | -7 | 18 |
 |  ⚪ 15 | <img src="https://crests.football-data.org/71.png" alt="Sunderland AFC" width="20" height="20"> Sunderland AFC | 17 | 4 | 5 | 8 | -9 | 17 |
-|  ⚪ 16 | <img src="https://crests.football-data.org/1076.png" alt="Coventry City FC" width="20" height="20"> Coventry City FC | 16 | 5 | 1 | 10 | -17 | 16 |
-|  ⚪ 17 | <img src="https://crests.football-data.org/63.png" alt="Fulham FC" width="20" height="20"> Fulham FC | 17 | 2 | 7 | 8 | -12 | 13 |
-|  🔴 18 | <img src="https://crests.football-data.org/349.png" alt="Ipswich Town FC" width="20" height="20"> Ipswich Town FC | 17 | 3 | 4 | 10 | -17 | 13 |
-|  🔴 19 | <img src="https://crests.football-data.org/354.png" alt="Crystal Palace FC" width="20" height="20"> Crystal Palace FC | 16 | 3 | 3 | 10 | -16 | 12 |
-|  🔴 20 | <img src="https://crests.football-data.org/66.png" alt="Manchester United FC" width="20" height="20"> Manchester United FC | 16 | 2 | 5 | 9 | -14 | 11 |
+|  ⚪ 16 | <img src="https://crests.football-data.org/1076.png" alt="Coventry City FC" width="20" height="20"> Coventry City FC | 17 | 5 | 1 | 11 | -19 | 16 |
+|  ⚪ 17 | <img src="https://crests.football-data.org/66.png" alt="Manchester United FC" width="20" height="20"> Manchester United FC | 17 | 3 | 5 | 9 | -12 | 14 |
+|  🔴 18 | <img src="https://crests.football-data.org/63.png" alt="Fulham FC" width="20" height="20"> Fulham FC | 17 | 2 | 7 | 8 | -12 | 13 |
+|  🔴 19 | <img src="https://crests.football-data.org/354.png" alt="Crystal Palace FC" width="20" height="20"> Crystal Palace FC | 17 | 3 | 4 | 10 | -16 | 13 |
+|  🔴 20 | <img src="https://crests.football-data.org/349.png" alt="Ipswich Town FC" width="20" height="20"> Ipswich Town FC | 17 | 3 | 4 | 10 | -17 | 13 |
 
 <!-- STANDINGS:END -->
 
